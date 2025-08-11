@@ -1,3 +1,18 @@
+## Reflexiones
+
+- **A (Navegación y Home):** Me gustó trabajar con `react-navigation` y entender la jerarquía de stacks. Me trabé con un conflicto de merge en `App.js`, pero aprendí a resolverlo con `git pull --rebase` y los marcadores de conflicto.
+
+- **B (Componentes reutilizables y Perfil):** Hice componentes chicos (Button, Spacer, Card) y los compartí entre pantallas. Recibí feedback para separar lógica de presentación y lo apliqué moviendo funciones a helpers. Me ayudó mucho hacer PRs chicos y frecuentes.
+
+- **C (Formulario y estilos globales):** Implementé un formulario con `TextInput` y validaciones simples. Unifiqué tipografías y paddings en un theme global. Me quedó claro que conviene crear ramas por feature para no mezclar cambios de UI con lógica.
+
+
+
+
+
+
+
+
 <!-- Improved compatibility of back to top link: See: https://github.com/othneildrew/Best-README-Template/pull/73 -->
 <a id="readme-top"></a>
 <!--
