@@ -1,3 +1,9 @@
+## Aportes de cada integrante
+- A: navegación y pantalla de inicio.
+- B: pantalla de perfil y componentes reutilizables.
+- C: formulario de contacto y estilos globales.
+
+
 <!-- Improved compatibility of back to top link: See: https://github.com/othneildrew/Best-README-Template/pull/73 -->
 <a id="readme-top"></a>
 <!--
